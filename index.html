@@ -11,10 +11,11 @@
   h1 { font-size: 20px; line-height: 1.4; }
   .sub { text-align: center; color: #8a7f70; font-size: 13px; margin-bottom: 14px; }
   .banner { background: #fff7dd; border: 1px solid #e8d9a0; border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.6; margin-bottom: 14px; color: #6b5a1f; }
-  .card { background: #fff; border-radius: 12px; padding: 14px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.06); border-left: 5px solid #c9c2b4; }
+  .card { background: #fff; border-radius: 12px; padding: 14px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.06); border-left: 5px solid #c9c2b4; cursor: pointer; }
   .card.hot { border-left-color: #d97706; }
   .card .row1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
   .name { font-size: 17px; font-weight: 700; }
+  .aka { font-size: 12px; color: #8a7f70; font-weight: 400; }
   .tag { font-size: 12px; color: #fff; background: #d97706; border-radius: 20px; padding: 2px 8px; white-space: nowrap; }
   .tag.wait { background: #6b8e23; }
   .tag.open { background: #b45309; }
@@ -25,9 +26,34 @@
   .count { font-size: 19px; font-weight: 700; color: #b45309; margin-top: 4px; font-variant-numeric: tabular-nums; }
   .count.over { color: #9b9186; }
   .meta { font-size: 12px; color: #9b9186; margin-top: 6px; }
+  .locline { font-size: 13px; color: #5f7a2e; margin-top: 6px; }
+  .hint { font-size: 12px; color: #b0a696; margin-top: 6px; }
   .note { font-size: 12px; color: #8a7f70; line-height: 1.7; margin-top: 18px; padding: 0 2px; }
   .refresh { text-align: center; font-size: 12px; color: #b0a696; margin-top: 14px; }
   .err { background: #fdecea; border: 1px solid #f5c6c0; color: #8f2f26; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin-bottom: 12px; display: none; }
+  /* 详情弹窗 */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 50; }
+  .sheet { background: #f4f1ea; width: 100%; max-width: 560px; max-height: 88vh; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 16px 16px 0 0; padding: 16px 16px 32px; }
+  .dhead { display: flex; align-items: center; gap: 8px; }
+  .dname { font-size: 19px; font-weight: 700; flex: 1; }
+  .closebtn { border: 1px solid #d8d0c2; background: #fff; border-radius: 50%; width: 30px; height: 30px; font-size: 15px; color: #6b5a1f; flex: none; }
+  .dsec { font-size: 15px; font-weight: 700; margin: 16px 0 8px; }
+  .mapname { font-size: 14px; font-weight: 700; color: #6b5a1f; margin: 10px 0 6px; }
+  .mapwrap { background: #fff; border: 1px solid #e3dcc9; border-radius: 12px; padding: 8px; }
+  .mapsvg { width: 100%; height: auto; display: block; }
+  .mapsvg .grid { stroke: #e8e2d2; }
+  .mapsvg .axis { fill: #b0a696; }
+  .mapsvg .pin { fill: #d97706; stroke: #fff; }
+  .mapsvg .pinnum { fill: #fff; text-anchor: middle; dominant-baseline: central; font-weight: 700; }
+  .mapnote { font-size: 12px; color: #9b9186; margin-top: 6px; line-height: 1.6; }
+  .loclist { list-style: none; margin-top: 8px; }
+  .loclist li { background: #fff; border: 1px solid #e8e2d2; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 14px; line-height: 1.7; }
+  .locnum { display: inline-block; background: #d97706; color: #fff; border-radius: 50%; width: 20px; height: 20px; line-height: 20px; text-align: center; font-size: 12px; font-weight: 700; margin-right: 4px; }
+  .coord { font-variant-numeric: tabular-nums; font-weight: 700; }
+  .copybtn { float: right; border: 1px solid #d97706; color: #b45309; background: #fff; border-radius: 16px; padding: 3px 10px; font-size: 12px; }
+  .single { font-size: 11px; color: #b45309; background: #fff7dd; border: 1px solid #e8d9a0; border-radius: 10px; padding: 1px 6px; }
+  .src { font-size: 12px; color: #9b9186; line-height: 1.5; margin-top: 2px; }
+  .note2 { font-size: 12px; color: #8a7f70; margin-top: 8px; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -36,15 +62,18 @@
 <div class="banner" id="emptyBanner" style="display:none">还没有任何捡取记录。微信发小祖一句“捡到了XX，时间”，记下来后这里就会出现倒计时。</div>
 <div class="err" id="errBox"></div>
 <div id="list"></div>
-<p class="note">说明：时间到了只代表“可以刷了”，不是闹钟一响就有——每次只在部分点位随机刷，到点了沿环线逐个点位巡查，别只蹲一个点。服务器维护后之前记的倒计时作废，要重新记。只做记录和预测，不碰游戏账号、不做自动采集。2026-12-06 新增 32 种：其中 13 种有多方来源，19 种目前只有一份汇总表或一家说法（详见《珍贵物资刷新机制.md》第三章），蹲之前以实测为准。</p>
+<p class="note">说明：时间到了只代表“可以刷了”，不是闹钟一响就有——每次只在部分点位随机刷，到点了沿环线逐个点位巡查，别只蹲一个点。服务器维护后之前记的倒计时作废，要重新记。只做记录和预测，不碰游戏账号、不做自动采集。2026-12-06 新增 32 种：其中 13 种有多方来源，19 种目前只有一份汇总表或一家说法（详见《珍贵物资刷新机制.md》第三章），蹲之前以实测为准。点任意一张卡片，可以看该物资的分布地图（按坐标落点、带序号）和全部点位清单，坐标能一键复制；位置数据在 locations.json 里，查不到的显示“位置待补充”，不瞎标。</p>
 <p class="refresh" id="refreshInfo">正在加载记录…</p>
+
+<div class="overlay" id="overlay"><div class="sheet" id="sheet"></div></div>
 
 <script>
 // 已知物资刷新间隔（小时）：[最早, 最晚, 最可能]，来源见仓库外《珍贵物资刷新机制.md》
 // 与 pickup.py 的 KNOWN 表保持一致；远古花苞档位待确认，band 为 null。
 var KNOWN = {
   "远古花苞": null,                       // 彦祖常蹲，档位待确认
-  "瓦尔哈拉·红袍企鹅": null,              // 彦祖常蹲，档位待确认（网上无“红袍企鹅”这个名字，疑似维京海雀/狂野维京海雀，见机制文档）
+  "瓦尔哈拉·维京海雀": null,              // 彦祖叫它“红袍企鹅”（2026-12-06 他亲口确认就是维京海雀，小企鹅，掉古代银币）；档位待确认
+  "瓦尔哈拉·狂野维京海雀": null,          // 大企鹅，掉古代银币+圣殿之钥；档位待确认
   "瓦尔哈拉·匣子": null,                  // 俗称“棺材”，档位待确认（芙蕾雅宝匣，靠圣殿之钥开，未见刷新时间）
   "水晶宝箱": [1, 1, 1],
   "附魔石宝箱": [1, 1, 1],
@@ -104,6 +133,7 @@ var KNOWN = {
 };
 var BANDS = { "2-6": [2, 6, 4], "9-13": [9, 13, 11] };
 var ORDER = Object.keys(KNOWN); // 远古花苞在第一位（置顶）
+var NICK = { "瓦尔哈拉·维京海雀": "彦祖叫它红袍企鹅" }; // 卡片和详情里显示的别名备注
 var TZ = "Asia/Shanghai";
 
 function parsePicked(s) { // "2026-12-01 22:30" 按北京时间解析
@@ -133,6 +163,10 @@ function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").rep
 var latest = {}; // item -> record
 var lastFetchAt = null;
 var lastFetchOk = false;
+var LOC = null; // locations.json 内容
+var locLoaded = false;
+var currentItem = null; // 详情弹窗当前物资
+var modalTimer = null;
 
 function windowFor(item, rec) {
   var span = KNOWN[item];
@@ -151,51 +185,68 @@ function windowFor(item, rec) {
   };
 }
 
-function render() {
+// 物资的刷新状态（卡片与详情弹窗共用）
+function statusFor(item) {
+  var rec = latest[item] || null;
+  var span = KNOWN[item];
+  var intervalText = span ? (span[0] === span[1] ? "约" + (span[0] >= 24 ? (span[0]/24) + "天" : span[0] < 1 ? Math.round(span[0]*60) + "分钟" : span[0] + "小时") : span[0] + "–" + span[1] + "小时") : "档位待确认";
   var now = new Date();
+  if (!rec) {
+    return { tag: "还没捡到过", tagCls: "unknown",
+      lines: '<div class="line">刷新间隔：<b>' + esc(intervalText) + '</b>' + (span ? '' : '（等你下次捡到时按档位算）') + '</div>',
+      count: "", meta: "没有记录" };
+  }
+  var w = windowFor(item, rec);
+  if (!w) {
+    return { tag: "档位待确认", tagCls: "unknown",
+      lines: '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
+        + '<div class="line">档位还没定，捡两次对上时间就标死。</div>',
+      count: "", meta: "来源：待确认" };
+  }
+  var state, cls;
+  if (now < w.earliest) { state = "未到窗口"; cls = "wait"; }
+  else if (now <= w.latest) { state = "窗口进行中"; cls = "open"; }
+  else { state = "已过窗口"; cls = "over"; }
+  var lines = '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
+    + (w.fixed
+        ? '<div class="line">下次大概：<b>' + esc(fmtFull(w.best)) + '</b> 生成</div>'
+        : '<div class="line">下次窗口：<b>' + esc(fmtFull(w.earliest)) + ' – ' + esc(fmtFull(w.latest)) + '</b></div>'
+          + '<div class="line">最可能去：<b>' + esc(fmtFull(w.best)) + '</b> 前后</div>');
+  var count = "";
+  if (now < w.earliest) count = '<div class="count">距窗口开启 ' + esc(fmtDur(w.earliest - now)) + '</div>';
+  else if (now <= w.latest) count = '<div class="count">窗口进行中，还剩 ' + esc(fmtDur(w.latest - now)) + '</div>';
+  else count = '<div class="count over">窗口已过，最佳时间是 ' + esc(fmtFull(w.best)) + '</div>';
+  return { tag: state, tagCls: cls, lines: lines, count: count, meta: "来源：" + esc(w.source) + " · 记录时间 " + esc(rec.picked_at) };
+}
+function statusInner(item) {
+  var s = statusFor(item);
+  return s.lines + s.count + '<div class="meta">' + s.meta + '</div>';
+}
+
+// 卡片上的分布摘要行
+function locSummary(item) {
+  if (!locLoaded) return '<div class="locline">分布：加载中…</div>';
+  var d = LOC && LOC.items ? LOC.items[item] : null;
+  if (!d || !(d.points && d.points.length)) return '<div class="locline">分布：位置待补充</div>';
+  var maps = [];
+  d.points.forEach(function(p){ if (maps.indexOf(p.map) < 0) maps.push(p.map); });
+  return '<div class="locline">分布：' + d.points.length + ' 个点位 · ' + esc(maps.join('、')) + '</div>';
+}
+
+function cardBody(item) {
+  var s = statusFor(item);
+  return '<div class="row1"><span class="name">' + esc(item) + (item === "远古花苞" ? ' ⭐常蹲' : '') + (NICK[item] ? ' <span class="aka">' + esc(NICK[item]) + '</span>' : '') + '</span>'
+    + '<span class="tag ' + s.tagCls + '">' + esc(s.tag) + '</span></div>'
+    + s.lines + s.count
+    + '<div class="meta">' + s.meta + '</div>'
+    + locSummary(item)
+    + '<div class="hint">点卡片看分布地图 ›</div>';
+}
+
+function render() {
   var html = "";
   ORDER.forEach(function(item){
-    var rec = latest[item] || null;
-    var span = KNOWN[item];
-    var intervalText = span ? (span[0] === span[1] ? "约" + (span[0] >= 24 ? (span[0]/24) + "天" : span[0] < 1 ? Math.round(span[0]*60) + "分钟" : span[0] + "小时") : span[0] + "–" + span[1] + "小时") : "档位待确认";
-    var tag = "", tagCls = "unknown", lines = "", count = "", meta = "";
-    if (!rec) {
-      tag = "还没捡到过"; tagCls = "unknown";
-      lines = '<div class="line">刷新间隔：<b>' + esc(intervalText) + '</b>' + (span ? '' : '（等你下次捡到时按档位算）') + '</div>';
-      meta = "没有记录";
-    } else {
-      var w = windowFor(item, rec);
-      if (!w) {
-        tag = "档位待确认"; tagCls = "unknown";
-        lines = '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
-              + '<div class="line">档位还没定，捡两次对上时间就标死。</div>';
-        meta = "来源：待确认";
-      } else {
-        var state, cls;
-        if (now < w.earliest) { state = "未到窗口"; cls = "wait"; }
-        else if (now <= w.latest) { state = "窗口进行中"; cls = "open"; }
-        else { state = "已过窗口"; cls = "over"; }
-        tag = state; tagCls = cls;
-        lines = '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
-              + (w.fixed
-                  ? '<div class="line">下次大概：<b>' + esc(fmtFull(w.best)) + '</b> 生成</div>'
-                  : '<div class="line">下次窗口：<b>' + esc(fmtFull(w.earliest)) + ' – ' + esc(fmtFull(w.latest)) + '</b></div>'
-                    + '<div class="line">最可能去：<b>' + esc(fmtFull(w.best)) + '</b> 前后</div>');
-        if (now < w.earliest) {
-          count = '<div class="count">距窗口开启 ' + esc(fmtDur(w.earliest - now)) + '</div>';
-        } else if (now <= w.latest) {
-          count = '<div class="count">窗口进行中，还剩 ' + esc(fmtDur(w.latest - now)) + '</div>';
-        } else {
-          count = '<div class="count over">窗口已过，最佳时间是 ' + esc(fmtFull(w.best)) + '</div>';
-        }
-        meta = "来源：" + esc(w.source) + " · 记录时间 " + esc(rec.picked_at);
-      }
-    }
-    html += '<div class="card' + (item === "远古花苞" ? " hot" : "") + '">'
-      + '<div class="row1"><span class="name">' + esc(item) + (item === "远古花苞" ? ' ⭐常蹲' : '') + '</span>'
-      + '<span class="tag ' + tagCls + '">' + esc(tag) + '</span></div>'
-      + lines + count
-      + '<div class="meta">' + meta + '</div></div>';
+    html += '<div class="card' + (item === "远古花苞" ? " hot" : "") + '" data-item="' + esc(item) + '">' + cardBody(item) + '</div>';
   });
   document.getElementById("list").innerHTML = html;
   document.getElementById("emptyBanner").style.display = Object.keys(latest).length ? "none" : "block";
@@ -236,7 +287,155 @@ function fetchRecords() {
     });
 }
 
+function fetchLocations() {
+  fetch("locations.json?ts=" + Date.now(), { cache: "no-store" })
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(j){ LOC = j; locLoaded = true; render(); if (currentItem) renderSheet(); })
+    .catch(function(e){ LOC = { items: {} }; locLoaded = true; render(); });
+}
+
+// ---- 详情弹窗：分布地图 ----
+
+function niceStep(raw) {
+  var p = Math.pow(10, Math.floor(Math.log10(raw)));
+  var n = raw / p;
+  if (n <= 1) return p;
+  if (n <= 2) return 2 * p;
+  if (n <= 5) return 5 * p;
+  return 10 * p;
+}
+
+// entries: [{p: point, n: 序号}]，按坐标比例落点的示意图（底图非游戏实景）
+function buildMapSVG(entries) {
+  var xs = entries.map(function(e){ return e.p.x; });
+  var ys = entries.map(function(e){ return e.p.y; });
+  var minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs);
+  var minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+  var padX = Math.max(400, (maxX - minX) * 0.15);
+  var padY = Math.max(400, (maxY - minY) * 0.15);
+  var x0 = minX - padX, x1 = maxX + padX, y0 = minY - padY, y1 = maxY + padY;
+  var w = x1 - x0, h = y1 - y0;
+  var u = Math.max(w, h); // 尺寸单位：按视口跨度缩放
+  var step = niceStep(Math.max(w, h) / 5);
+  var s = '<svg viewBox="' + x0 + ' ' + y0 + ' ' + w + ' ' + h + '" class="mapsvg" role="img" aria-label="分布示意图">';
+  var gx;
+  for (gx = Math.ceil(x0 / step) * step; gx <= x1; gx += step) {
+    s += '<line x1="' + gx + '" y1="' + y0 + '" x2="' + gx + '" y2="' + y1 + '" class="grid" stroke-width="' + (u * 0.002) + '"/>';
+    s += '<text x="' + (gx + u * 0.01) + '" y="' + (y0 + u * 0.04) + '" class="axis" font-size="' + (u * 0.028) + '">' + gx + '</text>';
+  }
+  var gy;
+  for (gy = Math.ceil(y0 / step) * step; gy <= y1; gy += step) {
+    s += '<line x1="' + x0 + '" y1="' + gy + '" x2="' + x1 + '" y2="' + gy + '" class="grid" stroke-width="' + (u * 0.002) + '"/>';
+    s += '<text x="' + (x0 + u * 0.01) + '" y="' + (gy - u * 0.01) + '" class="axis" font-size="' + (u * 0.028) + '">' + gy + '</text>';
+  }
+  entries.forEach(function(e){
+    s += '<g><circle cx="' + e.p.x + '" cy="' + e.p.y + '" r="' + (u * 0.022) + '" class="pin" stroke-width="' + (u * 0.004) + '"/>'
+      + '<text x="' + e.p.x + '" y="' + e.p.y + '" class="pinnum" font-size="' + (u * 0.03) + '">' + e.n + '</text>'
+      + '<title>' + esc((e.p.place || '') + ' ' + e.p.x + ',' + e.p.y) + '</title></g>';
+  });
+  s += '</svg>';
+  s += '<div class="mapnote">示意图：按坐标比例落点，底图非游戏实景；圆圈数字与下方清单序号对应。</div>';
+  return '<div class="mapwrap">' + s + '</div>';
+}
+
+function locSection(item) {
+  if (!locLoaded) return '<div class="dsec">分布位置</div><div class="line">位置数据加载中…</div>';
+  var d = LOC && LOC.items ? LOC.items[item] : null;
+  if (!d) return '<div class="dsec">分布位置</div><div class="line">位置待补充</div>';
+  var pts = d.points || [];
+  var html = '<div class="dsec">分布位置' + (pts.length ? ' · 共 ' + pts.length + ' 个点位' : '') + '</div>';
+  if (!pts.length) {
+    html += '<div class="line">位置待补充' + (d.note ? '（' + esc(d.note) + '）' : '') + '</div>';
+  } else {
+    var groups = {};
+    var order = [];
+    pts.forEach(function(p, i){
+      if (!groups[p.map]) { groups[p.map] = []; order.push(p.map); }
+      groups[p.map].push({ p: p, n: i + 1 });
+    });
+    order.forEach(function(map){
+      html += '<div class="mapname">' + esc(map) + '</div>';
+      html += buildMapSVG(groups[map]);
+    });
+    html += '<ol class="loclist">';
+    pts.forEach(function(p, i){
+      html += '<li><span class="locnum">' + (i + 1) + '</span> <b>' + esc(p.place || p.map) + '</b> <span class="coord">' + p.x + ',' + p.y + '</span>'
+        + ' <button class="copybtn" data-coord="' + p.x + ',' + p.y + '">复制坐标</button>'
+        + (p.single_source ? ' <span class="single">单来源</span>' : '')
+        + '<div class="src">' + esc(p.map + ' · ' + (p.source || '来源未注明')) + '</div></li>';
+    });
+    html += '</ol>';
+    if (d.note) html += '<div class="note2">' + esc(d.note) + '</div>';
+  }
+  if (d.areas && d.areas.length) {
+    html += '<div class="dsec">只有区域名（无坐标）</div><div class="line">' + d.areas.map(esc).join('、') + '</div>';
+  }
+  return html;
+}
+
+function renderSheet() {
+  var item = currentItem;
+  var s = statusFor(item);
+  var html = '<div class="dhead"><span class="dname">' + esc(item) + (NICK[item] ? ' <span class="aka">' + esc(NICK[item]) + '</span>' : '') + '</span><span class="tag ' + s.tagCls + '">' + esc(s.tag) + '</span><button class="closebtn" id="closeBtn" aria-label="关闭">✕</button></div>'
+    + '<div id="modalStatus">' + statusInner(item) + '</div>'
+    + locSection(item);
+  document.getElementById("sheet").innerHTML = html;
+}
+
+function openDetail(item) {
+  currentItem = item;
+  renderSheet();
+  document.getElementById("overlay").style.display = "flex";
+  document.body.style.overflow = "hidden";
+  if (modalTimer) clearInterval(modalTimer);
+  modalTimer = setInterval(function(){
+    if (!currentItem) return;
+    var el = document.getElementById("modalStatus");
+    if (el) el.innerHTML = statusInner(currentItem);
+  }, 1000);
+}
+
+function closeDetail() {
+  currentItem = null;
+  if (modalTimer) { clearInterval(modalTimer); modalTimer = null; }
+  document.getElementById("overlay").style.display = "none";
+  document.body.style.overflow = "";
+}
+
+function fallbackCopy(t) {
+  var ta = document.createElement("textarea");
+  ta.value = t;
+  ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+}
+function copyText(t, btn) {
+  function done(){ var old = btn.textContent; btn.textContent = "已复制"; setTimeout(function(){ btn.textContent = old; }, 1200); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(t).then(done, function(){ fallbackCopy(t); done(); });
+  } else { fallbackCopy(t); done(); }
+}
+
+document.getElementById("list").addEventListener("click", function(ev){
+  var card = ev.target.closest ? ev.target.closest(".card") : null;
+  if (card && card.getAttribute("data-item")) openDetail(card.getAttribute("data-item"));
+});
+document.getElementById("sheet").addEventListener("click", function(ev){
+  var btn = ev.target.closest ? ev.target.closest(".copybtn") : null;
+  if (btn) { copyText(btn.getAttribute("data-coord"), btn); return; }
+  if (ev.target.closest && ev.target.closest("#closeBtn")) { closeDetail(); return; }
+});
+document.getElementById("overlay").addEventListener("click", function(ev){
+  if (ev.target === this) closeDetail();
+});
+document.addEventListener("keydown", function(ev){
+  if (ev.key === "Escape" && currentItem) closeDetail();
+});
+
 fetchRecords();
+fetchLocations();
 setInterval(fetchRecords, 60 * 1000);
 setInterval(render, 1000);
 </script>

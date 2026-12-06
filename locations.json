@@ -1,0 +1,2180 @@
+{
+ "items": {
+  "上古鳄龙": {
+   "areas": [
+    "孤影雪山周围",
+    "孤影雪山西南雪山",
+    "孤影雪山东南雪山",
+    "孤影雪山南雪山"
+   ],
+   "note": "未找到数字坐标：4399（https://news.4399.com/czymf/shengwu/m/868729.html）只写分布在孤影雪山周围，神装网只写西南/东南/南雪山，均无数字坐标。",
+   "points": []
+  },
+  "云鸟": {
+   "areas": [
+    "南极星灯塔",
+    "孤影雪山",
+    "晨雾森林",
+    "拉鲁火山",
+    "落叶山脉"
+   ],
+   "note": "即云斑鹦鸟。分组刷新：5组，每组4点，维护更新时每组1个固定点必刷，被抓/被杀后24-36小时在该组4点中随机刷新，全图约6小时一只。注意：当游网（https://m.3h3.com/az/238881.html）给的是另一组近似坐标（如拉鲁火山 9149,8819、海角森林 7811,6531），与本表数字相差数十到上百，未并列以免混淆；233乐园飞行坐骑汇总（https://www.233leyuan.com/post-detail/2000882999816291256）只确认了更新必刷点地名（南极星灯塔、孤影雪山、晨雾森林、拉鲁火山、落叶山脉），未给数字。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "四角灯塔左下角岛屿（第一组，维护更新必刷）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 2280,
+     "y": 2180
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "北瞭望岛屿（第一组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 2235,
+     "y": 18184
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "北极星岛屿（第一组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 16710,
+     "y": 18200
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "南瞭望岛屿（第一组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 17290,
+     "y": 2200
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "孤影雪山左上角（第二组，维护更新必刷）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 8080,
+     "y": 15480
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "孤影雪山右上方遗迹楼顶（第二组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 9605,
+     "y": 16391
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "暮光山角附近（第二组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 10352,
+     "y": 13161
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "监狱岛上（第二组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 9358,
+     "y": 12553
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "拉鲁火山（第三组，维护更新必刷）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 9200,
+     "y": 8839
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林向上（第三组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 7805,
+     "y": 6540
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林向上（第三组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 8135,
+     "y": 7115
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林向上（第三组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 7639,
+     "y": 7445
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "牧野右下方高地（第四组，维护更新必刷）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 13110,
+     "y": 10030
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "牧野平原灯塔附近（第四组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 15050,
+     "y": 11291
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "牧野左侧遗迹楼顶（第四组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 13916,
+     "y": 11456
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "牧野右侧小岛（第四组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 15936,
+     "y": 11253
+    },
+    {
+     "map": "贝雅大陆（旧岛）",
+     "place": "旧晨雾森林岛（第五组，维护更新必刷）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 14610,
+     "y": 15680
+    },
+    {
+     "map": "贝雅大陆（旧岛）",
+     "place": "旧郁金香（第五组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 16380,
+     "y": 16490
+    },
+    {
+     "map": "贝雅大陆（旧岛）",
+     "place": "旧面包岛左下小岛（第五组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 14092,
+     "y": 13825
+    },
+    {
+     "map": "贝雅大陆（旧岛）",
+     "place": "旧岛中间峡谷（第五组）",
+     "single_source": true,
+     "source": "asp之家 创造与魔法云鸟怎么捕获 https://www.aspxhome.com/youxi/2021/452147.htm",
+     "x": 14557,
+     "y": 14346
+    }
+   ]
+  },
+  "剑齿虎王": {
+   "areas": [
+    "火山",
+    "银月丘陵",
+    "旧白金海岸"
+   ],
+   "note": "存疑：同一组5个坐标在233乐园文章中标注为普通剑齿虎（https://new.233leyuan.com/post-detail/2071793525854756864），只有OPPO该帖把它们写成剑齿虎王；另有来源称虎王在春日海岸旁小岛有3只、旧白金海岸也有分布，地图说法不统一，需游戏内实测核对。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸旁小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5191,
+     "y": 14591
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸旁小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5502,
+     "y": 14235
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸旁小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5569,
+     "y": 14086
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵晴方河左侧山地",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 14239,
+     "y": 7765
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵晴方河左侧山地",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 13462,
+     "y": 6793
+    }
+   ]
+  },
+  "北境宝箱": {
+   "areas": [],
+   "note": "北境岛共4个刷新点，约3-4小时刷新（另一帖称2-3小时），外观冰蓝色，开瓦雷亚武器/防具图纸和冰魄。两篇TapTap帖子给出的4个坐标完全一致，故single_source为false。",
+   "points": [
+    {
+     "map": "北境",
+     "place": "北境岛北境宝箱①",
+     "single_source": false,
+     "source": "TapTap 创造与魔法北境宝箱在哪 https://www.taptap.cn/moment/142280968923776476 ；另见 TapTap 创造与魔法瓦雷亚箱子在哪 https://www.taptap.cn/moment/142284522795305509（同一组4个坐标）",
+     "x": 12242,
+     "y": 18141
+    },
+    {
+     "map": "北境",
+     "place": "北境岛北境宝箱②",
+     "single_source": false,
+     "source": "TapTap 创造与魔法北境宝箱在哪 https://www.taptap.cn/moment/142280968923776476 ；另见 TapTap 创造与魔法瓦雷亚箱子在哪 https://www.taptap.cn/moment/142284522795305509（同一组4个坐标）",
+     "x": 11689,
+     "y": 18002
+    },
+    {
+     "map": "北境",
+     "place": "北境岛北境宝箱③",
+     "single_source": false,
+     "source": "TapTap 创造与魔法北境宝箱在哪 https://www.taptap.cn/moment/142280968923776476 ；另见 TapTap 创造与魔法瓦雷亚箱子在哪 https://www.taptap.cn/moment/142284522795305509（同一组4个坐标）",
+     "x": 11940,
+     "y": 17590
+    },
+    {
+     "map": "北境",
+     "place": "北境岛北境宝箱④",
+     "single_source": false,
+     "source": "TapTap 创造与魔法北境宝箱在哪 https://www.taptap.cn/moment/142280968923776476 ；另见 TapTap 创造与魔法瓦雷亚箱子在哪 https://www.taptap.cn/moment/142284522795305509（同一组4个坐标）",
+     "x": 11850,
+     "y": 17800
+    }
+   ]
+  },
+  "北境犀鸟": {
+   "areas": [
+    "北境",
+    "孤影雪山"
+   ],
+   "note": "24小时波动刷新，233乐园称每天每个岛北境刷一只、雪山刷一只（https://www.233leyuan.com/post-detail/2000882999816291256），与本表两点（北境+雪山）区域一致，但数字坐标仅见于论坛帖，故标single_source。4399北境犀鸟分布图（https://news.4399.com/czymf/shengwu/m/893374.html）只有图，无数字坐标。",
+   "points": [
+    {
+     "map": "北境",
+     "place": "北境",
+     "single_source": true,
+     "source": "游戏中心论坛 [攻略]《创造与魔法》非陆地坐骑 https://forum.cdo.oppomobile.com/read.php?tid=4384780&fid=3102&uid=309612027",
+     "x": 11767,
+     "y": 17988
+    },
+    {
+     "map": "贝雅大陆（孤影雪山）",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "游戏中心论坛 [攻略]《创造与魔法》非陆地坐骑 https://forum.cdo.oppomobile.com/read.php?tid=4384780&fid=3102&uid=309612027",
+     "x": 9669,
+     "y": 14425
+    }
+   ]
+  },
+  "北境遗迹": {
+   "areas": [
+    "北境岛"
+   ],
+   "note": "未找到。未找到名为北境遗迹的独立点位数字坐标。检索到的北境遗迹仅为神装网《创造与魔法黑曜石宝箱刷新时间》https://www.shenzhuang.com/yxbk/62924.html 中的一句话：北境遗迹每一个小时刷新一次、清空后刷新缩短到25分钟左右，未给位置或坐标。北境岛上的遗迹类点位另见：孤影雪山有两处黑曜石遗迹、旧岛雪地有水晶遗迹（TapTap《创造与魔法瓦雷亚石头在哪》https://www.taptap.cn/moment/156450747548962021），但来源未称其为北境遗迹，故不硬归入；北境岛4个宝箱坐标见北境宝箱一项。",
+   "points": []
+  },
+  "大角牛王": {
+   "areas": [
+    "春日海岸西孤岛",
+    "银月丘陵西岸往生谷",
+    "银月丘陵西岸暖风谷",
+    "枯骨山脉右下方（有来源称另有2只）"
+   ],
+   "note": "第5个坐标原文写为13912.6775，缺逗号，按相邻点位格式拆为(13912,6775)，已在source中保留原文出处；233乐园大角牛王文（https://new.233leyuan.com/post-detail/2019616544851866866）只给区域、配图无数字坐标。",
+   "points": [
+    {
+     "map": "春日海岸",
+     "place": "春日海岸左边的小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5089,
+     "y": 14446
+    },
+    {
+     "map": "春日海岸",
+     "place": "春日海岸左边的小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5456,
+     "y": 14266
+    },
+    {
+     "map": "春日海岸",
+     "place": "春日海岸左边的小岛",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 5648,
+     "y": 14134
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵西岸往生谷、暖风谷一带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 13585,
+     "y": 8067
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵西岸往生谷、暖风谷一带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 13912,
+     "y": 6775
+    }
+   ]
+  },
+  "天空果实": {
+   "areas": [
+    "龙树岛",
+    "水岛附近（有些在夕阳花旁）"
+   ],
+   "note": "来源未给每点单独地名，只说主要分布在水岛附近、有些在夕阳花旁。233乐园称刷新约3小时、有波动，分布区域为龙树岛（天空岛）。",
+   "points": [
+    {
+     "map": "天空群岛（龙树岛）",
+     "place": "水岛附近",
+     "single_source": false,
+     "source": "TapTap 创造与魔法天空果实位置 https://www.taptap.cn/moment/154270211728476962；花灵堡 创造与魔法天空果实位置图2021 https://www.hlybg.com/h/5269.html（两家数字一致）",
+     "x": 11629,
+     "y": 5869
+    },
+    {
+     "map": "天空群岛（龙树岛）",
+     "place": "水岛附近",
+     "single_source": false,
+     "source": "TapTap 创造与魔法天空果实位置 https://www.taptap.cn/moment/154270211728476962；花灵堡 创造与魔法天空果实位置图2021 https://www.hlybg.com/h/5269.html（两家数字一致）",
+     "x": 11805,
+     "y": 5806
+    },
+    {
+     "map": "天空群岛（龙树岛）",
+     "place": "水岛附近",
+     "single_source": false,
+     "source": "TapTap 创造与魔法天空果实位置 https://www.taptap.cn/moment/154270211728476962；花灵堡 创造与魔法天空果实位置图2021 https://www.hlybg.com/h/5269.html（两家数字一致）",
+     "x": 11885,
+     "y": 5779
+    },
+    {
+     "map": "天空群岛（龙树岛）",
+     "place": "水岛附近",
+     "single_source": false,
+     "source": "TapTap 创造与魔法天空果实位置 https://www.taptap.cn/moment/154270211728476962；花灵堡 创造与魔法天空果实位置图2021 https://www.hlybg.com/h/5269.html（两家数字一致）",
+     "x": 11138,
+     "y": 5136
+    },
+    {
+     "map": "天空群岛（龙树岛）",
+     "place": "水岛附近",
+     "single_source": false,
+     "source": "TapTap 创造与魔法天空果实位置 https://www.taptap.cn/moment/154270211728476962；花灵堡 创造与魔法天空果实位置图2021 https://www.hlybg.com/h/5269.html（两家数字一致）",
+     "x": 11331,
+     "y": 4735
+    }
+   ]
+  },
+  "岩浆龟": {
+   "areas": [
+    "黑屋小岛",
+    "旧面包岛",
+    "归霞湾苦修者甬道一带"
+   ],
+   "note": "数量说法冲突：4399（https://m.news.4399.com/czymf/shengwu/m/833799.html）称枯骨山脉地区2只、黑屋小岛2只，共4只，与ystcw的6个点位对不上，坐标仅ystcw一家，需实测核对。",
+   "points": [
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉北部",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 12225,
+     "y": 10962
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉中部",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 13393,
+     "y": 9455
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉中部",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 12475,
+     "y": 9223
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉南侧峡谷群",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 13244,
+     "y": 8024
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉南侧峡谷群",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 12169,
+     "y": 7255
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉南侧峡谷群",
+     "single_source": true,
+     "source": "ystcw 创造与魔法哪个宠物可以下水 https://www.ystcw.com/y/181110.html",
+     "x": 12353,
+     "y": 7907
+    }
+   ]
+  },
+  "岩火剑齿虎王": {
+   "areas": [
+    "拉鲁火山（多来源称有5个刷新点，但只给配图、未给数字坐标）"
+   ],
+   "note": "地图说法冲突：OPPO该帖把坐标写在孤影雪山名下，九游、TapTap等多来源均称岩火剑齿虎王分布在拉鲁火山；TapTap教程（https://www.taptap.cn/moment/53252039819396664）只给地图标记图、无数字坐标。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 12130,
+     "y": 17716
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 11630,
+     "y": 17514
+    }
+   ]
+  },
+  "巨猿": {
+   "areas": [
+    "乐乐河谷雨林",
+    "银月丘陵南部雨林",
+    "旧白金海湾雨林带",
+    "白金海湾微光森林"
+   ],
+   "note": "除第七群岛(1595,1774)外，其余点位来源只给区域描述、无数字坐标；4399（https://news.4399.com/czymf/shengwu/m/799840.html）只写主要分布在热带雨林（乐乐河谷和银月丘陵）。",
+   "points": [
+    {
+     "map": "第七群岛",
+     "place": "热带雨林",
+     "single_source": true,
+     "source": "法岛网 创造与魔法巨猿刷新地点具体在哪个区域 https://www.fadao770.com/gamezx01/16930.html",
+     "x": 1595,
+     "y": 1774
+    }
+   ]
+  },
+  "幼鲭鲨": {
+   "areas": [
+    "大陆四周的浅海",
+    "金谷草原旁海域",
+    "枯骨山脉与拉鲁火山之间海流",
+    "爱心岛周边浅海"
+   ],
+   "note": "未找到数字坐标：4399、OPPO等多来源只写大陆四周浅海有分布，无数字坐标。",
+   "points": []
+  },
+  "幽灵百合": {
+   "areas": [
+    "温玉草原",
+    "牧野平原环湖地带",
+    "仙女河沿岸",
+    "候鸟湖周边水域岸边（分布最密）"
+   ],
+   "note": "未找到数字坐标。TapTap荧光粉帖（https://www.taptap.cn/moment/15208261158439698）的绿荧光位置图为图片、无文字坐标；光音之声只给区域。幽灵百合即绿色荧光粉植株，采集多产绿色荧光粉、小概率掉落成品/种子，4399刷新表称刷新约0.6小时。",
+   "points": []
+  },
+  "暗黑霸王龙": {
+   "areas": [
+    "往生谷",
+    "流光列岛",
+    "拉鲁火山右边靠海的地方"
+   ],
+   "note": "4399该文标题为黑龙，文中明确黑龙即暗黑霸王龙（饲料、资质与暗黑霸王龙一致），故6个点位归入本项；另有九游页面给出的一组带小数坐标(9162,8825)等无法对应整数坐标、疑似AI生成，已舍弃。",
+   "points": [
+    {
+     "map": "往生谷和流光列岛",
+     "place": "超大陆最左边的三个小岛、单独的小岛上",
+     "single_source": false,
+     "source": "虎牙奶瓶 创造与魔法暗黑霸王龙在哪里刷新 坐标是多少 https://np.huya.com/news/articles/gonglue-articles-4333-7.html；OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 2653,
+     "y": 14437
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "火山片区1（常刷点）",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9903,
+     "y": 7499
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "火山片区2",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9839,
+     "y": 7330
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "火山片区3",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9330,
+     "y": 7672
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "火山片区4",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9124,
+     "y": 7869
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "树林片区1（常刷点）",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9137,
+     "y": 8814
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "树林片区2",
+     "single_source": true,
+     "source": "4399创造与魔法 黑龙刷新点详解 黑龙在哪里抓 https://news.4399.com/czymf/xinde/m/864584.html",
+     "x": 9558,
+     "y": 8875
+    }
+   ]
+  },
+  "暴力兔王": {
+   "areas": [
+    "孤影雪山"
+   ],
+   "note": "注意：该帖正文把这组坐标写在暴力兔王段落，但括号内写的是暴力兔分布，存在张冠李戴可能；另有来源称孤影雪山只有3只暴力兔王、九游称5个点，数量说法不一。4399暴力兔王文（https://news.4399.com/czymf/shengwu/m/833770.html）只写主要分布在雪山周围，无数字坐标。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 《创造与魔法》战宠融合之疯疯兔+紫蝠龙 https://forum.cdo.oppomobile.com/read.php?tid=4310123&fid=3102&uid=309612027",
+     "x": 9604,
+     "y": 15186
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 《创造与魔法》战宠融合之疯疯兔+紫蝠龙 https://forum.cdo.oppomobile.com/read.php?tid=4310123&fid=3102&uid=309612027",
+     "x": 8967,
+     "y": 15177
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 《创造与魔法》战宠融合之疯疯兔+紫蝠龙 https://forum.cdo.oppomobile.com/read.php?tid=4310123&fid=3102&uid=309612027",
+     "x": 9362,
+     "y": 14502
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 《创造与魔法》战宠融合之疯疯兔+紫蝠龙 https://forum.cdo.oppomobile.com/read.php?tid=4310123&fid=3102&uid=309612027",
+     "x": 10254,
+     "y": 14309
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 《创造与魔法》战宠融合之疯疯兔+紫蝠龙 https://forum.cdo.oppomobile.com/read.php?tid=4310123&fid=3102&uid=309612027",
+     "x": 9490,
+     "y": 14033
+    }
+   ]
+  },
+  "曼陀罗花": {
+   "areas": [
+    "枯骨山脉河岸",
+    "沙漠河流两岸",
+    "沙漠绿洲边缘",
+    "白金棕熊大峡谷悬崖",
+    "枯骨山脉灯塔河岸",
+    "黑屋小岛",
+    "牧野平原灯塔旁山坡（TapTap粉紫荧光帖提及的紫色刷新点）"
+   ],
+   "note": "未找到数字坐标。233乐园曼陀罗花指南（https://www.233leyuan.com/post-detail/1980533810582684178）与宏文网均只给区域名；TapTap荧光粉帖的紫/粉荧光位置图为图片、无文字坐标。曼陀罗花即紫色荧光粉植株，沿水系找、夜间光晕更显眼，4399刷新表称刷新约1.0小时。",
+   "points": []
+  },
+  "松露": {
+   "areas": [],
+   "note": "刷新约5-6小时。注意TapTap该帖把银月丘陵的5个坐标原样复制到了拉鲁火山名下，属明显抄错，未采用TapTap的拉鲁火山坐标，以4399为准。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "雪山分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 8850,
+     "y": 14689
+    },
+    {
+     "map": "孤影雪山",
+     "place": "雪山分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 10059,
+     "y": 15354
+    },
+    {
+     "map": "孤影雪山",
+     "place": "雪山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10003,
+     "y": 15503
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "拉鲁火山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10319,
+     "y": 7471
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "拉鲁火山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10336,
+     "y": 7566
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "拉鲁火山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10277,
+     "y": 7655
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "拉鲁火山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10306,
+     "y": 7696
+    },
+    {
+     "map": "拉鲁火山",
+     "place": "拉鲁火山分布点",
+     "single_source": true,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html",
+     "x": 10422,
+     "y": 7700
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 14036,
+     "y": 7292
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 14030,
+     "y": 7626
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 13848,
+     "y": 8032
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 13557,
+     "y": 7524
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 13122,
+     "y": 7216
+    },
+    {
+     "map": "春日海岸",
+     "place": "春日海岸分布点",
+     "single_source": false,
+     "source": "4399 创造与魔法松露在哪 怎么得 https://news.4399.com/czymf/wupin/cl/m/834172.html；TapTap 创造与魔法松露位置 https://www.taptap.cn/moment/160860037135206604",
+     "x": 6879,
+     "y": 15666
+    }
+   ]
+  },
+  "毒液龙王": {
+   "areas": [
+    "孤影雪山（4个点）",
+    "孤影雪山北部"
+   ],
+   "note": "未找到数字坐标：九游合集、4399及多来源只写孤影雪山有4个点、只给配图，无数字坐标；B站相关视频摘要中也无数字坐标。",
+   "points": []
+  },
+  "毒蘑菇": {
+   "areas": [
+    "放逐原野遗迹周围",
+    "永夜丘陵遗迹周围",
+    "金谷（少量）",
+    "荒岭遗迹周围",
+    "尖叫深渊遗迹周围",
+    "拉鲁火山（1个点，3个毒蘑菇）"
+   ],
+   "note": "数字坐标仅见于论坛GM回帖一家，故全部标single_source。游民星空（https://www.gamersky.com/handbooksy/201811/1118529.shtml）与4399毒液龙攻略只印证了海角森林上方3个、温玉草原山口2个、落叶山脉下方、放逐原野等区域，未给数字。刷新约2小时；遗迹/黑曜石宝箱也可开出毒蘑菇。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林上方",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 7992,
+     "y": 6674
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林上方",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 7965,
+     "y": 6512
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林上方",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 7815,
+     "y": 6521
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "温玉草原下方山口附近",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 8463,
+     "y": 10643
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "温玉草原下方山口附近",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 8458,
+     "y": 10648
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "落叶山脉下方",
+     "single_source": true,
+     "source": "游戏中心论坛 毒蘑菇在哪（官方GM回帖） https://forum.cdo.oppomobile.com/read.php?tid=1760718&fid=3102",
+     "x": 13807,
+     "y": 7327
+    }
+   ]
+  },
+  "氤氲之气": {
+   "areas": [
+    "四角灯塔附近水域",
+    "阳光岛沉眠之海祭坛附近海岸线"
+   ],
+   "note": "氤氲之息即海面漂浮的彩色气泡，1个气泡=5个氤氲之息，约5分钟刷新。4399美人鱼服装页（https://news.4399.com/czymf/xinde/m/859588.html）正文确认“到四角灯塔附近水域拾取”，但坐标只在配图里，文字版数字坐标见996与螃蟹游戏两家一致的列表。",
+   "points": [
+    {
+     "map": "第一群岛",
+     "place": "四角灯塔附近水域（气泡）",
+     "single_source": false,
+     "source": "996 魔法气泡/美人鱼和气泡坐标位置盘点 https://www.996.com/download/1216691/；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 1439,
+     "y": 1609
+    },
+    {
+     "map": "第一群岛",
+     "place": "四角灯塔附近水域（气泡）",
+     "single_source": false,
+     "source": "996 魔法气泡/美人鱼和气泡坐标位置盘点 https://www.996.com/download/1216691/；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 3127,
+     "y": 1651
+    },
+    {
+     "map": "第一群岛",
+     "place": "四角灯塔附近水域（气泡）",
+     "single_source": false,
+     "source": "996 魔法气泡/美人鱼和气泡坐标位置盘点 https://www.996.com/download/1216691/；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 3013,
+     "y": 2398
+    }
+   ]
+  },
+  "水晶宝箱": {
+   "areas": [
+    "竹笛山水晶遗迹",
+    "幽灵山脉水晶遗迹",
+    "拉鲁火山水晶遗迹（2处）"
+   ],
+   "note": "未找到带数字坐标的水晶宝箱点位。多个来源只说水晶宝箱在水晶遗迹底部、38级后地图显示水晶遗迹图标、约1小时刷新，未给数字坐标。4399沙漠地区篇有一处遗迹宝箱(1379,538)开水晶图纸，但原文称遗迹宝箱未称水晶宝箱，故未计入points，原文：4399《创造与魔法沙漠地区遗迹宝箱在哪 宝箱位置汇总》https://m.news.4399.com/czymf/xinde/m/838177.html。areas依据：游戏中心论坛《哪里有水晶遗迹！》https://forum.cdo.oppomobile.com/read.php?tid=964692&fid=3102（竹笛山、幽灵山脉）；游戏中心论坛《拉鲁火山：详细介绍》https://forum.cdo.oppomobile.com/read.php?tid=5984400&fid=3102&page=e（拉鲁火山有两个水晶遗迹）。",
+   "points": []
+  },
+  "水晶睡莲": {
+   "areas": [
+    "春日海岸左侧小岛",
+    "寂河叉路口",
+    "乐乐河谷镜花河",
+    "乐乐河谷冥想湖",
+    "乐乐河谷阴阳湖",
+    "温玉草原酒湖（双点位）",
+    "落叶山脉水域",
+    "龙树岛水域",
+    "天空群岛絮流之岛（全区域随机刷新）"
+   ],
+   "note": "未找到数字坐标。TapTap、三思网等多家来源只给区域名；最新机制称除絮流之岛外为固定点位、牵手湖已不再刷新、酒湖新增为2朵，但分布图均为图片、无文字坐标。刷新约12小时，单点每次1朵，夜间发光易找。",
+   "points": []
+  },
+  "水晶矿": {
+   "areas": [
+    "拉鲁火山（山腰、北边沙滩，矿点最密）",
+    "枯骨山脉右侧流火沙漠/凋零沙漠（矿点常连成斜线）",
+    "竹笛山",
+    "幽冥山脉",
+    "通天岛",
+    "孤影雪山",
+    "永夜丘陵",
+    "盛宴丘陵",
+    "荒岭",
+    "蛮荒山脉"
+   ],
+   "note": "水晶矿为分散刷新的矿体，多数来源只给区域。唯一文字数字坐标(9606,16383)原文已明确说明“只适合定位区域，不代表每次都会在同一处刷新水晶矿”，故仅作锚点，不可当作固定矿点。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山水晶遗址周边（区域锚点，非固定矿点）",
+     "single_source": true,
+     "source": "123安卓网 创造与魔法想知道孤影雪山水晶矿藏身之处 https://www.fangxu123.cn/gxuzx01/5594.html",
+     "x": 9606,
+     "y": 16383
+    }
+   ]
+  },
+  "水池龟": {
+   "areas": [
+    "各大陆海滩边",
+    "四大伊始之地沙滩",
+    "温玉草原沙滩",
+    "海角森林灯塔面前沙滩",
+    "银月丘陵海滩",
+    "金谷平原旁沙滩",
+    "乐乐河谷旁沙滩（2只）",
+    "白金海湾北边海滩"
+   ],
+   "note": "4399水池龟文（https://news.4399.com/czymf/shengwu/m/783467.html）只写分布各大陆海滩边、配图无数字坐标；另有一来源称第二群岛地标(8221,8218)有水池龟，但该文未说明是哪个群岛/地图，无法确认，舍弃未录入。",
+   "points": [
+    {
+     "map": "郁金香平原",
+     "place": "郁金香河边",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1682,
+     "y": 2583
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香河边",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1743,
+     "y": 2809
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香河边",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 2039,
+     "y": 3058
+    }
+   ]
+  },
+  "沙狼王": {
+   "areas": [
+    "枯骨山脉左边沙漠地带",
+    "枯骨山脉周边沙地",
+    "流火沙漠",
+    "凋零沙漠"
+   ],
+   "note": "第1个坐标原文连写为1087410179，缺逗号，按相邻点位格式拆为(10874,10179)，已注明；另有来源称沙狼王在沙漠只有两个点，与OPPO的5个点说法不一。",
+   "points": [
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉左边沙漠地带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 10874,
+     "y": 10179
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉左边沙漠地带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 10655,
+     "y": 9994
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉左边沙漠地带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 10352,
+     "y": 9749
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉左边沙漠地带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 18880,
+     "y": 9765
+    },
+    {
+     "map": "枯骨山脉",
+     "place": "枯骨山脉左边沙漠地带",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 11014,
+     "y": 9697
+    }
+   ]
+  },
+  "火马": {
+   "areas": [
+    "拉鲁火山（3只）",
+    "盛宴丘陵（1只）",
+    "海角森林上部",
+    "温玉草原"
+   ],
+   "note": "火马即红马；两坐标在OPPO帖、IT168及多站转载中一致。",
+   "points": [
+    {
+     "map": "第8群岛",
+     "place": "第8群岛",
+     "single_source": false,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102；IT168 创造与魔法火马坐骑捕捉全攻略 https://shike.it168.com/news/28080.html",
+     "x": 3324,
+     "y": 525
+    },
+    {
+     "map": "第8群岛",
+     "place": "第8群岛",
+     "single_source": false,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102；IT168 创造与魔法火马坐骑捕捉全攻略 https://shike.it168.com/news/28080.html",
+     "x": 3309,
+     "y": 522
+    }
+   ]
+  },
+  "灰鲭鲨": {
+   "areas": [
+    "地图四个角落的灯塔附近",
+    "南北极星塔附近",
+    "南瞭望星塔附近"
+   ],
+   "note": "未找到数字坐标：4399鲨鱼文与OPPO非陆地坐骑帖均只写灯塔附近，无数字坐标。",
+   "points": []
+  },
+  "熔火龙": {
+   "areas": [
+    "枯骨山脉周边沙漠地带",
+    "熔岩灯塔附近荒漠空地",
+    "黄金遗迹所在大陆顶端",
+    "沙漠与火山衔接地带"
+   ],
+   "note": "未找到数字坐标：熔火龙（火龙/飞龙）为全图随机刷新、一个岛三个龙坑随机刷一只，被捕7天/被杀3-5天刷新，4399熔火龙攻略（https://news.4399.com/czymf/xinde/m/952899.html）只给龙坑示意图、无数字坐标。",
+   "points": []
+  },
+  "独角兽": {
+   "areas": [
+    "开阔草原平原地带"
+   ],
+   "note": "第3个坐标原文为(8999,210748)，y值210748超出地图范围、疑似排版错误，已舍弃；4399独角兽文（https://news.4399.com/czymf/shengwu/m/833280.html）分布只给配图、无数字坐标。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 8409,
+     "y": 14975
+    },
+    {
+     "map": "孤影雪山",
+     "place": "孤影雪山",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 19255,
+     "y": 15031
+    }
+   ]
+  },
+  "狮鹫": {
+   "areas": [
+    "琉光山谷（最左边，更新必刷）",
+    "落霞岛（最右边，更新必刷）",
+    "春日海岸左边",
+    "晨雾森林",
+    "沙漠",
+    "天空之城",
+    "山谷"
+   ],
+   "note": "即猛禽狮鹫。233乐园称琉光山谷（最左边）和落霞岛（最右边）是更新必刷点、每天一个岛刷两只；本表两点按x值西/东对应，未在来源中逐点配对写明，故place只写西侧/东侧，岛名放areas。24小时波动刷新。另有神装网文章（https://www.shenzhuang.com/sygl/765526.html）只写黑森林/火山群岛/冰川山脉等地名且内容疑似AI拼凑，无数字坐标，未采用。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "更新必刷点（西侧）",
+     "single_source": false,
+     "source": "233乐园 狮鹫应该怎么驯服 https://www.233leyuan.com/post-detail/2014358430544004794；当游网 创造与魔法下载 https://www.3h3.com/az/73602.html（两家数字一致）",
+     "x": 5559,
+     "y": 14065
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "更新必刷点（东侧）",
+     "single_source": false,
+     "source": "233乐园 狮鹫应该怎么驯服 https://www.233leyuan.com/post-detail/2014358430544004794；当游网 创造与魔法下载 https://www.3h3.com/az/73602.html（两家数字一致）",
+     "x": 15872,
+     "y": 11387
+    }
+   ]
+  },
+  "狼王": {
+   "areas": [
+    "温玉草原",
+    "郁金香平原（2只）",
+    "白金海湾右下部分（2只）",
+    "雪峰",
+    "枯骨山脉"
+   ],
+   "note": "未找到数字坐标：233乐园狼王文（https://www.233leyuan.com/post-detail/1984417860727650873）只写温玉草原3只、郁金香平原2只，无数字坐标；视游网分布图也只有图、无数字坐标。",
+   "points": []
+  },
+  "猛犸象": {
+   "areas": [
+    "霜降草原",
+    "晨雾灯塔一带",
+    "旧凛冬河一带",
+    "白金海湾",
+    "牧野平原附近"
+   ],
+   "note": "4399猛犸象文（https://news.4399.com/czymf/shengwu/m/775900.html）只给分布图、无数字坐标；郁金香组为小坐标系，与贝雅大陆大坐标不可混用。",
+   "points": [
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1474,
+     "y": 2814
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1603,
+     "y": 3303
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1185,
+     "y": 3032
+    }
+   ]
+  },
+  "瓦尔哈拉·匣子": {
+   "areas": [
+    "瓦尔哈拉"
+   ],
+   "note": "游戏内叫芙蕾雅宝匣，靠圣殿之钥开启，玩家俗称“棺材”。未找到数字坐标；跑图攻略均为视频/图片形式，无文字坐标；可能没有固定刷新时间。来源：B站 BV15e411174q、233 乐园《创魔平民坐骑瓦尔哈拉泡泡和宝匣的重要刷新点位超快跑图路线》、tsight.io《圣殿之钥的使用与解读》。",
+   "points": []
+  },
+  "瓦尔哈拉·狂野维京海雀": {
+   "areas": [
+    "瓦尔哈拉"
+   ],
+   "note": "大企鹅，击败必得古代银币+圣殿之钥（圣殿之钥用于开启芙蕾雅宝匣）。未找到数字坐标。来源：B站 BV15e411174q《创魔英灵圣殿篇00 瓦尔哈拉地图解析》。",
+   "points": []
+  },
+  "瓦尔哈拉·维京海雀": {
+   "areas": [
+    "瓦尔哈拉（中枢）",
+    "瓦尔哈拉"
+   ],
+   "note": "小企鹅，击败必得古代银币。彦祖叫它“红袍企鹅”，2026-12-06 他亲口确认就是维京海雀。未找到数字坐标。来源：B站 BV15e411174q《创魔英灵圣殿篇00 瓦尔哈拉地图解析》及 233 乐园转载解析。",
+   "points": []
+  },
+  "竹笋": {
+   "areas": [
+    "各竹林片区",
+    "竹笛山遗迹附近",
+    "岁月平原遗迹周围",
+    "遗迹周围及银/金宝箱周围",
+    "雅乐河谷",
+    "仙女湖附近竹林",
+    "春日灯塔旁边小岛"
+   ],
+   "note": "数字坐标仅见钱美游一家，故全部标single_source。另996下载页称拉鲁火山竹笋刷新点(13442,6675)，与银月丘陵(13450,6679)数值相近但归属地图说法不同，未并入，入游戏核对。刷新约2小时。",
+   "points": [
+    {
+     "map": "牧野平原",
+     "place": "牧野平原右边小岛",
+     "single_source": true,
+     "source": "钱美游 创造与魔法竹笋分布究竟有何奥秘 http://www.qmykz.com/aszxdfgu/293366.html",
+     "x": 15700,
+     "y": 11273
+    },
+    {
+     "map": "牧野平原",
+     "place": "牧野平原右边小岛",
+     "single_source": true,
+     "source": "钱美游 创造与魔法竹笋分布究竟有何奥秘 http://www.qmykz.com/aszxdfgu/293366.html",
+     "x": 15995,
+     "y": 11248
+    },
+    {
+     "map": "牧野平原",
+     "place": "牧野平原右边小岛",
+     "single_source": true,
+     "source": "钱美游 创造与魔法竹笋分布究竟有何奥秘 http://www.qmykz.com/aszxdfgu/293366.html",
+     "x": 16215,
+     "y": 11253
+    },
+    {
+     "map": "银月丘陵",
+     "place": "银月丘陵左边区域",
+     "single_source": true,
+     "source": "钱美游 创造与魔法竹笋分布究竟有何奥秘 http://www.qmykz.com/aszxdfgu/293366.html",
+     "x": 13450,
+     "y": 6679
+    },
+    {
+     "map": "春日海岸",
+     "place": "春日海岸左边小岛，靠近河流天蓝之心",
+     "single_source": true,
+     "source": "钱美游 创造与魔法竹笋分布究竟有何奥秘 http://www.qmykz.com/aszxdfgu/293366.html",
+     "x": 5214,
+     "y": 14148
+    }
+   ]
+  },
+  "粉色烈焰": {
+   "areas": [
+    "拉鲁火山附近三个湖泊旁边",
+    "拉鲁火山河边（三个河边刷新点）",
+    "幻想森林",
+    "不归港下方刷莲花的湖右下角及左下角泥泞地",
+    "放逐原野遗迹",
+    "金谷灯塔下方放逐原野"
+   ],
+   "note": "未找到数字坐标。4399粉色烈焰页（https://m.news.4399.com/czymf/wupin/cl/m/861229.html）与粉色荧光粉页分布图均为图片、无文字坐标；TapTap刷粉色荧光粉帖只作文字方位描述。粉色烈焰即粉色荧光粉植株，刷新约2小时。",
+   "points": []
+  },
+  "红蓝莲": {
+   "areas": [
+    "安乐河入海口分叉点（红莲）"
+   ],
+   "note": "红莲与蓝莲合并为一条。蓝莲刷新约12小时；各湖点位的红蓝朵数按虎牙原文标注。另有来源称银月丘陵蓝莲点为(15774,7868)，与233乐园/虎牙的(13182,7574)(13758,7000)不一致，未并入points。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸西侧小岛（蓝莲）",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》蓝莲花最多刷新点汇总 https://www.233leyuan.com/post-detail/2126363139258687488；虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 5061,
+     "y": 14324
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸西侧小岛（蓝莲）",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》蓝莲花最多刷新点汇总 https://www.233leyuan.com/post-detail/2126363139258687488；虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 5715,
+     "y": 14147
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸西侧小岛（蓝莲）",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》蓝莲花最多刷新点汇总 https://www.233leyuan.com/post-detail/2126363139258687488；虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 5345,
+     "y": 14099
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵水域（蓝莲）",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》蓝莲花最多刷新点汇总 https://www.233leyuan.com/post-detail/2126363139258687488；虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 13182,
+     "y": 7574
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵水域（蓝莲）",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》蓝莲花最多刷新点汇总 https://www.233leyuan.com/post-detail/2126363139258687488；虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 13758,
+     "y": 7000
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "六色瑶湖（红莲3朵、蓝莲2朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 9337,
+     "y": 11889
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "天使湖（蓝莲2朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 10865,
+     "y": 10750
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "天使湖（红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 10826,
+     "y": 10726
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "天使湖（蓝莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 10771,
+     "y": 10750
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "枫湖（蓝莲2朵、红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 12759,
+     "y": 9303
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "孤影湖（蓝莲1朵、红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 8773,
+     "y": 14343
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "点星湖（红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 7215,
+     "y": 14744
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "残月湖（蓝莲1朵、红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 5890,
+     "y": 14637
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春光湖（蓝莲1朵、红莲1朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 5407,
+     "y": 12802
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "闪电湖（红莲2朵）",
+     "single_source": true,
+     "source": "虎牙奶瓶 创造与魔法莲花位置在哪 https://np.huya.com/news/articles/gonglue-articles-4078-6.html",
+     "x": 6464,
+     "y": 12538
+    }
+   ]
+  },
+  "罕见宝箱": {
+   "areas": [
+    "南极星灯塔附近深海（4399称目前只发现1个）",
+    "北极星灯塔附近深海（4399称有2个）",
+    "北瞭望灯塔附近深海",
+    "四角灯塔附近深海区域（泛指）"
+   ],
+   "note": "逍遥手游网原文坐标写作(10272.4249)、(10210.4112)，按小数点分隔解读为x=10272,y=4249和x=10210,y=4112；长短途原文坐标写作，解读为x=2138,y=18094。数量上有出入：长短途称北瞭望灯塔有四个罕见宝箱，4399《创造与魔法深海区资源 罕见宝箱在哪？》https://news.4399.com/czymf/xinde/m/855348.html 称北瞭望灯塔目前只看到一个、南极星灯塔附近1个、北极星灯塔2个，以4399为准时北瞭望只计1个。罕见宝箱主要出远古宝石，分布在四角灯塔深海，来源：游戏中心论坛《萌新小课堂——宝箱小百科》https://forum.cdo.oppomobile.com/read.php?tid=4823934&fid=3102。",
+   "points": [
+    {
+     "map": "海底世界",
+     "place": "罕见宝箱",
+     "single_source": true,
+     "source": "逍遥手游网 创造与魔法海洋小宝箱的具体位置 https://www.xyzs.com/news/57828.html",
+     "x": 10272,
+     "y": 4249
+    },
+    {
+     "map": "海底世界",
+     "place": "罕见宝箱",
+     "single_source": true,
+     "source": "逍遥手游网 创造与魔法海洋小宝箱的具体位置 https://www.xyzs.com/news/57828.html",
+     "x": 10210,
+     "y": 4112
+    },
+    {
+     "map": "深海区",
+     "place": "北瞭望灯塔附近罕见宝箱",
+     "single_source": true,
+     "source": "长短途 创造与魔法怎么获得罕见宝箱 https://mip.changduantu.com/article/cNTU1M2ZhODJlZTAyYzIyNGEzMzkzNDI5u.html",
+     "x": 2138,
+     "y": 18094
+    }
+   ]
+  },
+  "美人鱼": {
+   "areas": [
+    "北瞭望灯塔",
+    "北极星灯塔",
+    "南瞭望灯塔",
+    "南极星灯塔",
+    "雨海"
+   ],
+   "note": "美人鱼只在远离海岸的深海出现，不近岸，约12小时刷新。注意第4点(13241,18737)的y值与其他各点（约1800-1900）量级差异极大，但114手机乐园与螃蟹游戏两家原文均如此写，原样照录、未擅自改成1873，入游戏前务必核对。4399美人鱼服装页（https://news.4399.com/czymf/xinde/m/859588.html）的美人鱼/气泡坐标只在配图里，未采用其图片坐标。",
+   "points": [
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 15239,
+     "y": 1924
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 17539,
+     "y": 1859
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 14241,
+     "y": 1823
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 13241,
+     "y": 18737
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 2741,
+     "y": 8237
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 5741,
+     "y": 7236
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 5241,
+     "y": 5237
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 3742,
+     "y": 4737
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛附近远海",
+     "single_source": false,
+     "source": "114手机乐园 创造与魔法美人鱼出现地点在哪 https://www.114shouji.com/news/13727.html；螃蟹游戏 小龙虾钓取地点全解析（美人鱼套装） https://www.pxb7.com/docDetail/hyzx/625158",
+     "x": 2741,
+     "y": 5237
+    }
+   ]
+  },
+  "虎皮鲨": {
+   "areas": [
+    "深海与浅海的交界处",
+    "大陆四周海域"
+   ],
+   "note": "该帖给的第2个点原文为(447, 1 58002)，排版错乱无法解析为整数坐标，已舍弃；4399鲨鱼文（https://m.news.4399.com/czymf/wenda/m/865667.html）只写深海与浅海交界处、配图无数字坐标。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "深海与浅海的交界处",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》非陆地坐骑 https://forum.cdo.oppomobile.com/read.php?tid=4384780&fid=3102&uid=309612027",
+     "x": 19189,
+     "y": 14563
+    }
+   ]
+  },
+  "辣椒": {
+   "areas": [
+    "冷门遗迹周边",
+    "面包岛爱心形小岛",
+    "天空岛水岛",
+    "旅行者遗迹附近",
+    "阳光岛跳台附近岩缝"
+   ],
+   "note": "刷新约30分钟-1小时。另有来源称辣椒主产于枯骨山脉沙漠/白金海湾/落叶山脉，与233乐园的乐乐河谷+银月丘陵说法冲突，两边均只给区域、未给可核对的数字坐标差异点，points以233乐园为准。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "乐乐河谷西南角河岸",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752；TapTap 创造与魔法饲料攻略 https://www.taptap.cn:443/app/51645/strategy/entity/32286398",
+     "x": 4975,
+     "y": 11167
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "乐乐河谷中部",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 5303,
+     "y": 11540
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "乐乐河谷北部",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 5715,
+     "y": 11926
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵中部山谷东侧山脚",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 15681,
+     "y": 7759
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵东侧平原",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 15717,
+     "y": 8389
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵东侧平原",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 16166,
+     "y": 8150
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵东侧平原",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 15821,
+     "y": 7951
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "银月丘陵东侧平原",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》辣椒哪里多 https://www.233leyuan.com/post-detail/2119734444243402752",
+     "x": 16103,
+     "y": 7947
+    }
+   ]
+  },
+  "远古花苞": {
+   "areas": [
+    "努恩斯天空群岛"
+   ],
+   "note": "除以下两点外未找到其他数字坐标；233乐园《创魔40期，记完你就可以跑花苞了》（https://new.233leyuan.com/post-detail/1996966827778429855）点位只在帖内图片中，文本抓取不到数字坐标；B站相关视频摘要只提到“刷了两个远古花苞”，未给坐标。需人工看图或游戏内实测补点，绝不硬编。",
+   "points": [
+    {
+     "map": "天空群岛",
+     "place": "第8群岛",
+     "single_source": false,
+     "source": "彦祖微信截图 2026-12-01（实测捡取）",
+     "x": 8991,
+     "y": 5119
+    },
+    {
+     "map": "天空群岛",
+     "place": "第7群岛",
+     "single_source": false,
+     "source": "彦祖微信截图 2026-12-01（实测捡取）",
+     "x": 9412,
+     "y": 5832
+    }
+   ]
+  },
+  "附魔石宝箱": {
+   "areas": [
+    "北境（二级附魔石宝箱，棕黄色，开1个2级+5个1级附魔石，共4个，无数字坐标）",
+    "孤影雪山水晶遗迹（二级附魔石宝箱1个，无数字坐标）",
+    "两个旧岛雪山的水晶遗迹（二级附魔石宝箱各1个，无数字坐标）",
+    "孤影雪山北方水晶遗迹（雪地遗迹附魔石宝箱，无数字坐标）",
+    "旧郁金香山顶水晶遗迹（雪地遗迹附魔石宝箱，无数字坐标）",
+    "拉鲁火山（2个火附魔石宝箱，无数字坐标）"
+   ],
+   "note": "以上14个数字坐标均为一级附魔石宝箱（金宝箱），4399原文自述不记录所有附魔石宝箱的位置，数字坐标仅此一家来源，故全部标single_source。二级附魔石宝箱只有区域/分布图描述，未在正文找到数字坐标，来源：游戏中心论坛《二级附魔石宝箱及北境寒矿》https://forum.cdo.oppomobile.com/read.php?tid=3246292；53软件园《创造与魔法雪地遗迹宝箱位置地图指南》https://www.53soft.com/106059.html（该文自述为道听途说）；拉鲁火山2个火附魔石宝箱来源：游戏中心论坛《拉鲁火山：详细介绍》https://forum.cdo.oppomobile.com/read.php?tid=5984400&fid=3102&page=e。北境4个二级附魔石宝箱与北境宝箱4个坐标是否为同一组点位，来源未明说，故不合并。",
+   "points": [
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱①（1-2个一级电附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15062,
+     "y": 16336
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱②（3-4个一级电附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15455,
+     "y": 16649
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱③（5-6个一级电附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15389,
+     "y": 16729
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱④（3-4个一级电附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15364,
+     "y": 16967
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑤（3-4个一级冰附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14975,
+     "y": 16722
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑥（3-4个一级冰附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14861,
+     "y": 16725
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑦（三处宝箱，分别5-6火附魔石、5-6冰附魔石、5-6电附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15012,
+     "y": 16885
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑧（3-4个一级冰附魔石，需飞行魔法）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14969,
+     "y": 17045
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑨（5-6个一级冰附魔石，需飞行魔法）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14951,
+     "y": 17026
+    },
+    {
+     "map": "郁金香平原",
+     "place": "附魔石宝箱⑩（5-6个一级冰附魔石，需飞行魔法）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14345,
+     "y": 17104
+    },
+    {
+     "map": "永夜丘陵",
+     "place": "附魔石宝箱①（5-6个火附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14255,
+     "y": 5510
+    },
+    {
+     "map": "永夜丘陵",
+     "place": "附魔石宝箱②（5-6个火附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 15013,
+     "y": 5923
+    },
+    {
+     "map": "放逐野原",
+     "place": "附魔石宝箱（5-6个火附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 13243,
+     "y": 10054
+    },
+    {
+     "map": "荒岭",
+     "place": "附魔石宝箱（5-6个火附魔石）",
+     "single_source": true,
+     "source": "4399 创造与魔法附魔石刷新地点＆附魔指南 https://news.4399.com/czymf/xinde/m/843577.html",
+     "x": 14888,
+     "y": 10740
+    }
+   ]
+  },
+  "陆行鸟": {
+   "areas": [
+    "温玉草原",
+    "春日海岸左边心形小岛",
+    "海角森林",
+    "银月丘陵灯塔",
+    "雪山",
+    "荒漠",
+    "第十一群岛",
+    "落欧岛"
+   ],
+   "note": "6个数字坐标仅见于该TapTap帖，故全部标single_source。其他来源只给区域：论坛称春日左边心形岛屿山顶、面包岛、温玉草原；另有低可信度聚合站称雪山岛(1081,3470)、沙漠(524,737)、第十一群岛(830,349)等三位数坐标，与游戏内四/五位数坐标体系明显不符，未采用。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "海角森林上方",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 7799,
+     "y": 6499
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "枯骨山脉左边沙漠",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 10908,
+     "y": 9896
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "枯骨山脉上方湖",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 12431,
+     "y": 10823
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "枯骨山脉右下",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 13204,
+     "y": 8024
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "金谷草原右边",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 13709,
+     "y": 11883
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "春日海岸左边小岛",
+     "single_source": true,
+     "source": "TapTap 陆行鸟位置 https://www.taptap.cn/moment/201794278660247167",
+     "x": 5263,
+     "y": 14273
+    }
+   ]
+  },
+  "雪狼王": {
+   "areas": [
+    "郁金香平原（16只）",
+    "凛冬河",
+    "晨雾森林（1只）",
+    "旅行者雪山遗迹旁",
+    "月影密林"
+   ],
+   "note": "未找到数字坐标；多来源称雪狼王现阶段无法打晕、无法捕捉（OPPO坐骑帖写暂时无法捕捉，视游网写不要想抓捕的事），只作位置记录。",
+   "points": []
+  },
+  "雪猛犸": {
+   "areas": [
+    "孤影雪山四角",
+    "雪山地区（每个岛2-4只）"
+   ],
+   "note": "4399雪猛犸文（https://news.4399.com/czymf/shengwu/m/833797.html）只写雪山周围四个角落刷新、配图无数字坐标；乐汇组与郁金香组为不同坐标系，不可混用。",
+   "points": [
+    {
+     "map": "孤影雪山",
+     "place": "雪山周边",
+     "single_source": true,
+     "source": "乐汇网 打雪原猛犸象如何在创造与魔法中扮演重要角色 https://m.lehui033.com/gamezx01/19498.html",
+     "x": 9927,
+     "y": 16507
+    },
+    {
+     "map": "孤影雪山",
+     "place": "雪山周边",
+     "single_source": true,
+     "source": "乐汇网 打雪原猛犸象如何在创造与魔法中扮演重要角色 https://m.lehui033.com/gamezx01/19498.html",
+     "x": 10363,
+     "y": 15686
+    },
+    {
+     "map": "孤影雪山",
+     "place": "雪山周边",
+     "single_source": true,
+     "source": "乐汇网 打雪原猛犸象如何在创造与魔法中扮演重要角色 https://m.lehui033.com/gamezx01/19498.html",
+     "x": 7100,
+     "y": 15234
+    },
+    {
+     "map": "孤影雪山",
+     "place": "雪山周边",
+     "single_source": true,
+     "source": "乐汇网 打雪原猛犸象如何在创造与魔法中扮演重要角色 https://m.lehui033.com/gamezx01/19498.html",
+     "x": 10135,
+     "y": 13522
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 956,
+     "y": 3598
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1123,
+     "y": 3637
+    }
+   ]
+  },
+  "霸王龙": {
+   "areas": [
+    "落叶山脉周边",
+    "拉鲁火山附近区域",
+    "白金海湾黎明山脉和草原"
+   ],
+   "note": "两组坐标属于不同坐标系/版本：九游组为贝雅大陆大坐标（14000-18000量级），郁金香组为小坐标（1000-3000量级），不可混用；另有水中霸王龙见于旧白金海湾，位置只有配图、无数字坐标。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "九游 创造与魔法霸王龙捕捉位置介绍 https://sou.9game.cn/tails/zmxzddn-1266497.html",
+     "x": 5865,
+     "y": 14392
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "九游 创造与魔法霸王龙捕捉位置介绍 https://sou.9game.cn/tails/zmxzddn-1266497.html",
+     "x": 4976,
+     "y": 14734
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "九游 创造与魔法霸王龙捕捉位置介绍 https://sou.9game.cn/tails/zmxzddn-1266497.html",
+     "x": 16404,
+     "y": 16119
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "九游 创造与魔法霸王龙捕捉位置介绍 https://sou.9game.cn/tails/zmxzddn-1266497.html",
+     "x": 16266,
+     "y": 16256
+    },
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "九游 创造与魔法霸王龙捕捉位置介绍 https://sou.9game.cn/tails/zmxzddn-1266497.html",
+     "x": 18174,
+     "y": 13925
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1897,
+     "y": 3114
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1770,
+     "y": 3249
+    },
+    {
+     "map": "郁金香平原",
+     "place": "郁金香平原",
+     "single_source": true,
+     "source": "多多软件站/18183 创造与魔法贝雅大陆郁金香boss分布点攻略 https://m.ddooo.com/softdown/172754.htm",
+     "x": 1774,
+     "y": 3373
+    }
+   ]
+  },
+  "青色陆行鸟": {
+   "areas": [
+    "枯骨山脉左边沙漠"
+   ],
+   "note": "即青鸟。4399（https://news.4399.com/czymf/shengwu/m/833282.html）与233乐园（https://new.233leyuan.com/post-detail/2049710506832502784）都只给区域“枯骨山脉左边沙漠刷新”，无数字坐标；数字坐标仅见于论坛帖原文“第一群岛坐标处（9139,15898）就有几率会刷新陆行鸟”，原文此处写的是“陆行鸟”而非明确“青色”，存在歧义，已如实标注，请以枯骨山脉左边沙漠为主、该点为辅。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "第一群岛",
+     "single_source": true,
+     "source": "游戏中心论坛 [攻略]《创造与魔法》坐骑（中阶） https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 9139,
+     "y": 15898
+    }
+   ]
+  },
+  "青魔王花": {
+   "areas": [
+    "沙漠绿洲附近（蓝色荧光粉主产区）",
+    "天空群岛龙树岛别洞天岛屿底部"
+   ],
+   "note": "未找到数字坐标。TapTap荧光粉帖（https://www.taptap.cn/moment/15208261158439698）的蓝荧光位置图为图片、无文字坐标；其他来源只提沙漠绿洲附近与龙树岛别洞天有分布。青魔王花即蓝色荧光粉植株，4399刷新表称刷新约0.8小时。",
+   "points": []
+  },
+  "飞龙": {
+   "areas": [
+    "黄金遗迹那块大陆顶端",
+    "枯骨山脉周边沙漠、熔岩灯塔附近荒漠（6岛沙漠，3个龙坑随机刷一只）"
+   ],
+   "note": "未找到。飞龙即熔火龙，55级可捕。4399（https://news.4399.com/czymf/xinde/m/854167.html）只给区域“黄金遗迹那块大陆顶端”，无数字坐标；175手游网（https://m.175syg.com/gamezx03/186677.html）称全地图随机一处刷新一只、被抓7天/被杀3天刷新、维护后大概率刷新；114手机乐园（https://www.114shouji.com/game/223920.html）称6岛沙漠有3个地点（配图，无数字）。points为空，按铁律不编坐标。",
+   "points": []
+  },
+  "骨龙": {
+   "areas": [
+    "北境灯塔北侧石林与雪原平地",
+    "6岛石林",
+    "7岛平地"
+   ],
+   "note": "即北境骨龙（冰飞龙），65级可捕，世界BOSS，7天波动刷新。233乐园称“骨龙更新后每个岛刷一只（可能延迟）”，未给数字；114手机乐园（https://www.114shouji.com/game/223920.html）与718手游网（https://www.liucui718.cn/ucuizx01/6417.html）只给区域“6岛石林/7岛平地、北境灯塔北侧石林与雪原平地”，无数字坐标。",
+   "points": [
+    {
+     "map": "北境",
+     "place": "北境骨龙坐骑位置",
+     "single_source": true,
+     "source": "游戏中心论坛 [攻略]《创造与魔法》非陆地坐骑 https://forum.cdo.oppomobile.com/read.php?tid=4384780&fid=3102&uid=309612027",
+     "x": 11766,
+     "y": 18333
+    }
+   ]
+  },
+  "黑曜石宝箱": {
+   "areas": [
+    "琉光列岛（4个岛的遗迹各1个，另最上岛遗迹顶端还有1个，共5个）",
+    "远洋岛",
+    "通天岛",
+    "彩金山脉（2处：山上、川江沿岸）",
+    "盛宴丘陵（2处）",
+    "暗影谷（1处）",
+    "竹笛山山顶（2个）",
+    "放逐原野遗迹内（4个）",
+    "放逐原野与荒岭交界（1个）",
+    "顽石山脉靠海处（1个）",
+    "落叶山脉河对面遗迹顶端（1个）",
+    "幽灵山脉（1个）",
+    "永夜丘陵（1个）",
+    "蛮荒山脉（2个：山顶、山下）",
+    "尖叫深渊（1个）",
+    "银月山（1个）",
+    "冷月港（1个）",
+    "拉鲁火山黑曜石遗迹顶部（1处）"
+   ],
+   "note": "未找到带数字坐标的黑曜石宝箱点位，仅有区域/数量汇总。黑曜石宝箱在黑曜石遗迹顶部，48级后地图显示黑曜石遗迹图标，约3小时刷新。areas主要依据强悍游戏网《创造与魔法黑曜石宝箱位置大全》https://www.qianghan.com.cn/gonglue/243373.html 与游戏中心论坛《创造与魔法黑曜石宝箱位置汇总》https://forum.cdo.oppomobile.com/read.php?tid=1522844&fid=3102（两处清单一致）；拉鲁火山1处依据游戏中心论坛《拉鲁火山：详细介绍》https://forum.cdo.oppomobile.com/read.php?tid=5984400&fid=3102&page=e。注意该汇总有玩家评论称好像都是旧版的，需以游戏内遗迹图标核对。",
+   "points": []
+  },
+  "黑曜石矿": {
+   "areas": [
+    "金谷新岛重生点左侧",
+    "竹笛山（整座山都是水晶矿和黑曜石矿）",
+    "通天岛",
+    "幽冥山脉睡袋以上位置",
+    "永夜丘陵",
+    "蛮荒山脉",
+    "盛宴丘陵睡袋附近（少量）",
+    "拉鲁火山",
+    "枯骨山脉沙漠（三处）",
+    "孤影雪山"
+   ],
+   "note": "两家来源给出的第一群岛坐标相差仅5（14975,6289 vs 14980,6290），疑似同一矿点的不同记录，原样并列，未合并、未取舍。4399超大陆矿产分布页（https://news.4399.com/czymf/xinde/m/843010.html）只给区域与睡袋位置图，无文字数字坐标。",
+   "points": [
+    {
+     "map": "第一群岛",
+     "place": "第一群岛黑曜石矿点",
+     "single_source": true,
+     "source": "超好玩手游网 黑曜石矿 https://www.zznvt.com/shouyouzixun/6061.html",
+     "x": 14975,
+     "y": 6289
+    },
+    {
+     "map": "第一群岛",
+     "place": "第一群岛黑曜石矿点",
+     "single_source": true,
+     "source": "233乐园 黑曜石矿哪里多 https://www.233leyuan.com/post-detail/1939889897443205896",
+     "x": 14980,
+     "y": 6290
+    }
+   ]
+  },
+  "黑马": {
+   "areas": [
+    "远洋岛遗迹旁",
+    "竹庙山的遗迹",
+    "荒岭",
+    "顽石山脉"
+   ],
+   "note": "第3个坐标原文为(7780,42)，y值疑似截断缺位数，已舍弃；4399黑马文（https://m.news.4399.com/czymf/shengwu/m/833271.html）分布只给配图、无数字坐标。",
+   "points": [
+    {
+     "map": "贝雅大陆",
+     "place": "未注明具体地点名（来源只给坐标列表）",
+     "single_source": true,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102",
+     "x": 15121,
+     "y": 9722
+    },
+    {
+     "map": "第七群岛",
+     "place": "第七群岛",
+     "single_source": false,
+     "source": "OPPO游戏中心论坛 [攻略]《创造与魔法》坐骑(中阶) https://forum.cdo.oppomobile.com/read.php?tid=4384592&fid=3102；虎牙奶瓶 创造与魔法黑马怎么捕捉 https://np.huya.com/news/articles/gonglue-articles-4420-14.html（该文作12630,11569，近似一致）",
+     "x": 12627,
+     "y": 11570
+    }
+   ]
+  },
+  "龙涎草": {
+   "areas": [
+    "枯骨山脉左边的沙漠"
+   ],
+   "note": "刷新约9-15小时，维护后强制刷新；上线后需在线等2-5分钟才可见。4399龙涎草页（https://m.news.4399.com/czymf/wupin/cl/m/863450.html）只给分布图图片、无文字坐标，未采用。",
+   "points": [
+    {
+     "map": "第二群岛",
+     "place": "沙漠最上方必刷点",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776；青元攻略网 蹲龙草的最佳时间一览 https://guide.qywcom.com/7b20a52416b2c31fc7dd.html（老坐标11315,10717与之相近）",
+     "x": 11320,
+     "y": 10720
+    },
+    {
+     "map": "第二群岛",
+     "place": "沙漠最上方随机点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 11300,
+     "y": 10770
+    },
+    {
+     "map": "第二群岛",
+     "place": "沙漠最下方必刷点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 11480,
+     "y": 9050
+    },
+    {
+     "map": "第二群岛",
+     "place": "沙漠最下方随机点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 11540,
+     "y": 9050
+    },
+    {
+     "map": "第二群岛",
+     "place": "海边附近必刷点",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776；青元攻略网 https://guide.qywcom.com/7b20a52416b2c31fc7dd.html（老坐标10416,9781与之相近）",
+     "x": 10420,
+     "y": 9780
+    },
+    {
+     "map": "第二群岛",
+     "place": "海边附近随机点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 10420,
+     "y": 9850
+    },
+    {
+     "map": "第二群岛",
+     "place": "沙漠左侧必刷点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 10500,
+     "y": 9890
+    },
+    {
+     "map": "第二群岛",
+     "place": "沙漠左侧随机点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 10500,
+     "y": 9820
+    },
+    {
+     "map": "第二群岛",
+     "place": "遗迹右下方必刷点",
+     "single_source": false,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776；青元攻略网 https://guide.qywcom.com/7b20a52416b2c31fc7dd.html（老坐标11156,10740与之相近）",
+     "x": 11160,
+     "y": 10740
+    },
+    {
+     "map": "第二群岛",
+     "place": "遗迹右下方随机点",
+     "single_source": true,
+     "source": "233乐园 《创造与魔法》龙涎草位置大全｜5组必刷点坐标+高效采集技巧 https://www.233leyuan.com/post-detail/2124719776123211776",
+     "x": 11190,
+     "y": 10780
+    }
+   ]
+  },
+  "龙草": {
+   "areas": [
+    "北境左上、左下、右上、右下四个区域（每区5个候选点，每区每次只刷1个，单岛最多4根）"
+   ],
+   "note": "未找到数字坐标。攻略中“龙草”常指冰龙草/冰霜龙涎草（北境骨龙饲料材料），与沙漠龙涎草不是同一种；4399冰龙涎草分布图、北境资源图均为图片、无文字数字坐标，故不编造。另TapTap北境帖称每岛4个刷新点，与233乐园“4区各5点”说法不一致，待游戏内核对。如指沙漠的龙涎草，见下一条。",
+   "points": []
+  },
+  "龙蜒草": {
+   "areas": [
+    "高阶野外区域的坡地、岩壁边缘、高地平台（哈六未给具体地图名）"
+   ],
+   "note": "未找到数字坐标。哈六网专题（https://www.haliu.com/shcs/202611/215224.html）只给刷新机制（约24小时、候选点随机刷、计时从上次采集起算）与大致地形，未给任何地图名与坐标；多轮搜索未见其他来源给出数字坐标。注意与龙涎草、龙草均不同物，不可套用其坐标。",
+   "points": []
+  }
+ },
+ "updated": "2026-12-06",
+ "version": 1
+}
