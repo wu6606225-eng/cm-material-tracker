@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>创造与魔法 · 三七二伏服 — 珍贵物资刷新记录</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f4f1ea; color: #2b2620; padding: 16px 14px 40px; }
+  header { text-align: center; margin: 6px 0 4px; }
+  h1 { font-size: 20px; line-height: 1.4; }
+  .sub { text-align: center; color: #8a7f70; font-size: 13px; margin-bottom: 14px; }
+  .banner { background: #fff7dd; border: 1px solid #e8d9a0; border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.6; margin-bottom: 14px; color: #6b5a1f; }
+  .card { background: #fff; border-radius: 12px; padding: 14px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.06); border-left: 5px solid #c9c2b4; }
+  .card.hot { border-left-color: #d97706; }
+  .card .row1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .name { font-size: 17px; font-weight: 700; }
+  .tag { font-size: 12px; color: #fff; background: #d97706; border-radius: 20px; padding: 2px 8px; white-space: nowrap; }
+  .tag.wait { background: #6b8e23; }
+  .tag.open { background: #b45309; }
+  .tag.over { background: #9b9186; }
+  .tag.unknown { background: #8a7f70; }
+  .line { font-size: 14px; line-height: 1.7; color: #4a4238; margin-top: 6px; }
+  .line b { color: #2b2620; }
+  .count { font-size: 19px; font-weight: 700; color: #b45309; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .count.over { color: #9b9186; }
+  .meta { font-size: 12px; color: #9b9186; margin-top: 6px; }
+  .note { font-size: 12px; color: #8a7f70; line-height: 1.7; margin-top: 18px; padding: 0 2px; }
+  .refresh { text-align: center; font-size: 12px; color: #b0a696; margin-top: 14px; }
+  .err { background: #fdecea; border: 1px solid #f5c6c0; color: #8f2f26; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin-bottom: 12px; display: none; }
+</style>
+</head>
+<body>
+<header><h1>创造与魔法 · 珍贵物资刷新记录</h1></header>
+<p class="sub">三七二伏服 · 北京时间 · 每 60 秒自动拉取最新记录</p>
+<div class="banner" id="emptyBanner" style="display:none">还没有任何捡取记录。微信发小祖一句“捡到了XX，时间”，记下来后这里就会出现倒计时。</div>
+<div class="err" id="errBox"></div>
+<div id="list"></div>
+<p class="note">说明：时间到了只代表“可以刷了”，不是闹钟一响就有——每次只在部分点位随机刷，到点了沿环线逐个点位巡查，别只蹲一个点。服务器维护后之前记的倒计时作废，要重新记。只做记录和预测，不碰游戏账号、不做自动采集。</p>
+<p class="refresh" id="refreshInfo">正在加载记录…</p>
+
+<script>
+// 已知物资刷新间隔（小时）：[最早, 最晚, 最可能]，来源见仓库外《珍贵物资刷新机制.md》
+// 与 pickup.py 的 KNOWN 表保持一致；远古花苞档位待确认，band 为 null。
+var KNOWN = {
+  "远古花苞": null,                       // 彦祖常蹲，档位待确认
+  "瓦尔哈拉·红袍企鹅": null,              // 彦祖常蹲，档位待确认
+  "瓦尔哈拉·匣子": null,                  // 俗称“棺材”，档位待确认
+  "水晶宝箱": [1, 1, 1],
+  "附魔石宝箱": [1, 1, 1],
+  "罕见宝箱": [1.3, 1.3, 1.3],
+  "黑曜石宝箱": [3, 3, 3],
+  "北境宝箱": [3, 3, 3],
+  "天空果实": [1.5, 2.5, 2],
+  "松露": [5, 5, 5],
+  "龙草": [12, 12, 12],
+  "美人鱼": [12, 12, 12],
+  "红蓝莲": [12, 12, 12],
+  "云鸟": [12, 24, 18],
+  "龙蜒草": [22, 26, 24],
+  "飞龙": [168, 168, 168],
+  "骨龙": [168, 168, 168],
+  "狮鹫": [72, 72, 72],
+  "北境遗迹": [1, 1, 1],
+  "毒蘑菇": [35/60, 35/60, 35/60],
+  "辣椒": [0.5, 0.5, 0.5],
+  "竹笋": [0.5, 0.5, 0.5],
+  "氤氲之气": [5/60, 5/60, 5/60],
+  "水晶矿": [0.5, 0.5, 0.5]
+};
+var BANDS = { "2-6": [2, 6, 4], "9-13": [9, 13, 11] };
+var ORDER = Object.keys(KNOWN); // 远古花苞在第一位（置顶）
+var TZ = "Asia/Shanghai";
+
+function parsePicked(s) { // "2026-12-01 22:30" 按北京时间解析
+  var m = s.match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+  if (!m) return null;
+  return new Date(Date.UTC(+m[1], +m[2]-1, +m[3], +m[4]-8, +m[5]));
+}
+function fmtFull(dt) { // "12月02日 10:30"
+  var p = new Intl.DateTimeFormat("zh-CN", { timeZone: TZ, month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(dt);
+  var o = {}; p.forEach(function(x){ o[x.type] = x.value; });
+  return o.month + "月" + o.day + "日 " + o.hour + ":" + o.minute;
+}
+function fmtDur(ms) {
+  if (ms < 0) ms = 0;
+  var s = Math.floor(ms / 1000);
+  var d = Math.floor(s / 86400); s %= 86400;
+  var h = Math.floor(s / 3600); s %= 3600;
+  var m = Math.floor(s / 60); var ss = s % 60;
+  var out = "";
+  if (d > 0) out += d + "天";
+  if (h > 0 || d > 0) out += h + "小时";
+  out += m + "分" + (ss < 10 ? "0" : "") + ss + "秒";
+  return out;
+}
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+var latest = {}; // item -> record
+var lastFetchAt = null;
+var lastFetchOk = false;
+
+function windowFor(item, rec) {
+  var span = KNOWN[item];
+  var src = "实测表";
+  if (!span) {
+    if (rec.band && BANDS[rec.band]) { span = BANDS[rec.band]; src = "官网" + rec.band + "小时档"; }
+    else return null;
+  }
+  var picked = parsePicked(rec.picked_at);
+  if (!picked) return null;
+  return {
+    earliest: new Date(picked.getTime() + span[0]*3600*1000),
+    latest:   new Date(picked.getTime() + span[1]*3600*1000),
+    best:     new Date(picked.getTime() + span[2]*3600*1000),
+    source: src, fixed: span[0] === span[1]
+  };
+}
+
+function render() {
+  var now = new Date();
+  var html = "";
+  ORDER.forEach(function(item){
+    var rec = latest[item] || null;
+    var span = KNOWN[item];
+    var intervalText = span ? (span[0] === span[1] ? "约" + (span[0] >= 24 ? (span[0]/24) + "天" : span[0] + "小时") : span[0] + "–" + span[1] + "小时") : "档位待确认";
+    var tag = "", tagCls = "unknown", lines = "", count = "", meta = "";
+    if (!rec) {
+      tag = "还没捡到过"; tagCls = "unknown";
+      lines = '<div class="line">刷新间隔：<b>' + esc(intervalText) + '</b>' + (span ? '' : '（等你下次捡到时按档位算）') + '</div>';
+      meta = "没有记录";
+    } else {
+      var w = windowFor(item, rec);
+      if (!w) {
+        tag = "档位待确认"; tagCls = "unknown";
+        lines = '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
+              + '<div class="line">档位还没定，捡两次对上时间就标死。</div>';
+        meta = "来源：待确认";
+      } else {
+        var state, cls;
+        if (now < w.earliest) { state = "未到窗口"; cls = "wait"; }
+        else if (now <= w.latest) { state = "窗口进行中"; cls = "open"; }
+        else { state = "已过窗口"; cls = "over"; }
+        tag = state; tagCls = cls;
+        lines = '<div class="line">上次捡到：<b>' + esc(fmtFull(parsePicked(rec.picked_at))) + '</b>' + (rec.place ? '（' + esc(rec.place) + '）' : '') + '</div>'
+              + (w.fixed
+                  ? '<div class="line">下次大概：<b>' + esc(fmtFull(w.best)) + '</b> 生成</div>'
+                  : '<div class="line">下次窗口：<b>' + esc(fmtFull(w.earliest)) + ' – ' + esc(fmtFull(w.latest)) + '</b></div>'
+                    + '<div class="line">最可能去：<b>' + esc(fmtFull(w.best)) + '</b> 前后</div>');
+        if (now < w.earliest) {
+          count = '<div class="count">距窗口开启 ' + esc(fmtDur(w.earliest - now)) + '</div>';
+        } else if (now <= w.latest) {
+          count = '<div class="count">窗口进行中，还剩 ' + esc(fmtDur(w.latest - now)) + '</div>';
+        } else {
+          count = '<div class="count over">窗口已过，最佳时间是 ' + esc(fmtFull(w.best)) + '</div>';
+        }
+        meta = "来源：" + esc(w.source) + " · 记录时间 " + esc(rec.picked_at);
+      }
+    }
+    html += '<div class="card' + (item === "远古花苞" ? " hot" : "") + '">'
+      + '<div class="row1"><span class="name">' + esc(item) + (item === "远古花苞" ? ' ⭐常蹲' : '') + '</span>'
+      + '<span class="tag ' + tagCls + '">' + esc(tag) + '</span></div>'
+      + lines + count
+      + '<div class="meta">' + meta + '</div></div>';
+  });
+  document.getElementById("list").innerHTML = html;
+  document.getElementById("emptyBanner").style.display = Object.keys(latest).length ? "none" : "block";
+  var info = lastFetchOk
+    ? "记录已更新于 " + new Intl.DateTimeFormat("zh-CN", { timeZone: TZ, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(lastFetchAt) + " · 每 60 秒自动刷新"
+    : "暂时拉不到最新记录，显示的是上次拉到的内容";
+  document.getElementById("refreshInfo").textContent = info;
+}
+
+function fetchRecords() {
+  fetch("records.jsonl?ts=" + Date.now(), { cache: "no-store" })
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(function(text){
+      var next = {};
+      text.split("\n").forEach(function(line){
+        line = line.trim();
+        if (!line) return;
+        try {
+          var rec = JSON.parse(line);
+          if (!rec.item || !rec.picked_at) return;
+          if (rec.server && rec.server !== "三七二伏") return; // 只看本服
+          var prev = next[rec.item];
+          if (!prev || rec.picked_at > prev.picked_at) next[rec.item] = rec;
+        } catch (e) { /* 跳过坏行 */ }
+      });
+      latest = next;
+      lastFetchAt = new Date();
+      lastFetchOk = true;
+      document.getElementById("errBox").style.display = "none";
+      render();
+    })
+    .catch(function(e){
+      lastFetchOk = false;
+      var box = document.getElementById("errBox");
+      box.textContent = "拉取记录失败（" + e.message + "），稍后会自动再试。";
+      box.style.display = "block";
+      render();
+    });
+}
+
+fetchRecords();
+setInterval(fetchRecords, 60 * 1000);
+setInterval(render, 1000);
+</script>
+</body>
+</html>
