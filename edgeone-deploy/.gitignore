@@ -1,0 +1,4 @@
+# 兑换码表和卖家码单绝不能传到仓库、绝不能部署出去，否则整份码单公开，任何人都能拿码白做。
+# 发码工具默认把 codes-out 写到 edgeone-deploy 外面；就算有人手滑写到这里，git 也不会收。
+codes-out/
+tools/codes-out/

@@ -1,0 +1,1 @@
+{"dependencies":{"cos-nodejs-sdk-v5":"^2.13.0"},"description":"电子贺卡完整版：接收 DIY 配置和照片，存到腾讯云 COS，返回成品卡地址（腾讯云 SCF，广州地域）","engines":{"node":">=18"},"main":"index.js","name":"greeting-card-save","version":"1.0.0"}
